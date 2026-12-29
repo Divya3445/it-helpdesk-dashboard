@@ -1,0 +1,7 @@
+category_id,category_name,priority,sla_hours
+1,Password and Access,Low,8
+2,Laptop Hardware,Medium,48
+3,Software Install,Low,24
+4,Network and VPN,High,8
+5,Email and Teams,Medium,24
+6,Business Application,High,16
